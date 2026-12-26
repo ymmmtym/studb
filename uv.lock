@@ -40,14 +40,15 @@ wheels = [
 
 [[package]]
 name = "django-bootstrap4"
-version = "1.1.1"
+version = "26.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
+    { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e2/55/abcf5d3ec1d7f5ad2de583d47381d4d9397ff7b08adf58ffcdfc7ff3d146/django-bootstrap4-1.1.1.tar.gz", hash = "sha256:39f97cbce85eb66f6d76be2029bae171bd3863d0c6932b1c2dae7f299c569b90", size = 45112, upload-time = "2019-12-11T05:24:51.268Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/62/c129068da09c27dc96955a180ac32beb003730b4e9e2427dec2303eb3720/django_bootstrap4-26.3.tar.gz", hash = "sha256:2dca1178f99d11abb3d30c474423276e7d9621949e7e2c8bf49fcc7b37ea3c16", size = 71055, upload-time = "2026-10-11T09:05:00.436Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0e/48/0a5198d1b2167eaba43612508dce8e89917c70d74c18af0b0de5840f4a68/django_bootstrap4-1.1.1-py3-none-any.whl", hash = "sha256:0fcd84f8414a58b43df0b331c00c8b2f1786ae28f75f419b4d33b06fca43e0d1", size = 26318, upload-time = "2019-12-11T05:24:48.396Z" },
+    { url = "https://files.pythonhosted.org/packages/72/22/ca28effd96aa261f458ccbb1758bd19dfc2e96efec136162fff7560c6af8/django_bootstrap4-26.3-py3-none-any.whl", hash = "sha256:882dd69e6378188ad0de9ca0cd5a67c45c7fad680917a05fd6e942991fd0c142", size = 26615, upload-time = "2026-10-11T09:04:59.328Z" },
 ]
 
 [[package]]
@@ -157,7 +158,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "django", specifier = "==5.2.20" },
-    { name = "django-bootstrap4", specifier = "==1.1.1" },
+    { name = "django-bootstrap4", specifier = "==26.3" },
     { name = "pillow", specifier = "==13.0.0" },
 ]
 
